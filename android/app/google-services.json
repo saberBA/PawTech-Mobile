@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1089374424916",
+    "project_id": "pawtech-97vpqa",
+    "storage_bucket": "pawtech-97vpqa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089374424916:android:24779b4baf0b5760c442c1",
+        "android_client_info": {
+          "package_name": "com.esprit.pawtech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmITfewl1PlpxSyz9-Rvi0rN3Nrh26bhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089374424916:android:014c897e100aea5cc442c1",
+        "android_client_info": {
+          "package_name": "com.mycompany.pawtech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmITfewl1PlpxSyz9-Rvi0rN3Nrh26bhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
