@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "837581746053",
+    "project_id": "shop-pawtech-skg5uc",
+    "storage_bucket": "shop-pawtech-skg5uc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837581746053:android:d9515e4e11c5e4f6851eec",
+        "android_client_info": {
+          "package_name": "com.flutterflow.coffeeshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU2W_DPI61VMqGu13sz1DZpkg8g5Ho8C8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
