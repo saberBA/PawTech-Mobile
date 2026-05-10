@@ -1,0 +1,18 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "consultation",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "Diagnostic",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Dateconsultation",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ]
+}
