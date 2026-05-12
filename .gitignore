@@ -1,0 +1,47 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+flutter_export_environment.sh
+
+# iOS
+Pods/
+DerivedData/
+*.xcworkspace
+*.xcuserdatad
+*.xcscmblueprint
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+Runner.xcworkspace/
+Flutter/Flutter.framework
+Flutter/Flutter.podspec
+Flutter/engine/Flutter.xcframework
+Generated.xcconfig
+
+# Android
+.gradle/
+/local.properties
+/.idea/
+*.iml
+/captures/
+.externalNativeBuild/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Python backend artifacts
+python_knn/hls_streams/
+python_knn/models/
+python_knn/serviceAccountKey.json

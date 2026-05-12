@@ -1,0 +1,61 @@
+export '/pages/auth/signin/signin_widget.dart' show SigninWidget;
+export '/pages/auth/signup/signup_widget.dart' show SignupWidget;
+export '/pages/auth/success/success_widget.dart' show SuccessWidget;
+export '/pages/auth/forgetpasswort/forgetpasswort_widget.dart' show ForgetpasswortWidget;
+export '/pages/auth/resetpass/resetpass_widget.dart' show ResetpassWidget;
+export '/pages/auth/profilesettings/profilesettings_widget.dart' show ProfilesettingsWidget;
+export '/pages/auth/changepassword/changepassword_widget.dart' show ChangepasswordWidget;
+export '/pages/auth/otpauth/otpauth_widget.dart' show OtpauthWidget;
+export '/home_page_sidebar_widget.dart' show HomePageSidebarWidget, HealthStatusWidget;
+export '/stations/stations_widget.dart' show StationsWidget;
+export '/station_dashboard/station_dashboard_widget.dart' show StationDashboardWidget;
+export '/camera_menu/camera_menu_widget.dart' show CameraMenuWidget;
+export '/camera_control/camera_control_widget.dart' show CameraControlWidget;
+export '/alerts/alerts_widget.dart' show AlertsWidget;
+export '/station_view/station_view_widget.dart' show StationViewWidget;
+export '/add_station/add_station_widget.dart' show AddStationWidget;
+export '/edit_station/edit_station_widget.dart' show EditStationWidget;
+export '/pages/table/table_widget.dart' show TableWidget;
+export '/pages/adddog/adddog_widget.dart' show AdddogWidget;
+export '/pages/edit/edit_widget.dart' show EditWidget;
+export '/pages/view/view_widget.dart' show ViewWidget;
+export '/ziptag_track/ziptag_track_widget.dart' show ZiptagTrackWidget;
+export '/list_reclamation/list_reclamation_widget.dart' show ListReclamationWidget;
+export '/add_reclamation/add_reclamation_widget.dart' show AddReclamationWidget;
+export '/details_reclamation/details_reclamation_widget.dart' show DetailsReclamationWidget;
+export '/edit_recl/edit_recl_widget.dart' show EditReclWidget;
+export '/pages/dashreclamationa/dashboard/dashboard_widget.dart' show DashboardWidget;
+export '/pages/dashreclamationa/dashboardreclamation/dashboardreclamation_widget.dart' show DashboardreclamationWidget;
+export '/pages/dashreclamationa/dashdetailsreclamation/dashdetailsreclamation_widget.dart' show DashdetailsreclamationWidget;
+export '/pages/dashreclamationa/dashreply/dashreply_widget.dart' show DashreplyWidget;
+export '/pages/dashreclamationa/dasheditrec/dasheditrec_widget.dart' show DasheditrecWidget;
+export '/pages/dashreclamationa/notification/notification_widget.dart' show NotificationWidget;
+export '/pages/dashreclamationa/notif/notif_widget.dart' show NotifWidget;
+export '/pages/dashreclamationa/notifications/notifications_widget.dart' show NotificationsWidget;
+export '/pages/allmainpages/homescreennew/homescreennew_widget.dart' show HomescreennewWidget;
+export '/custom_code/widgets/mqtt_map_widget.dart' show MqttMapWidget;
+export '/listeconsultations/listeconsultations_widget.dart'
+    show ListeconsultationsWidget;
+export '/ajout_c/ajout_c_widget.dart' show AjoutCWidget;
+export '/modifier_c/modifier_c_widget.dart' show ModifierCWidget;
+export '/listesuivis/listesuivis_widget.dart' show ListesuivisWidget;
+export '/ajoutsuivi/ajoutsuivi_widget.dart' show AjoutsuiviWidget;
+export '/modifier_s/modifier_s_widget.dart' show ModifierSWidget;
+export '/prediction_i_a/prediction_i_a_widget.dart' show PredictionIAWidget;
+export '/ajoutvet/ajoutvet_widget.dart' show AjoutvetWidget;
+export '/listevet/listevet_widget.dart' show ListevetWidget;
+
+// Events module
+export '/pages/events/events_widget.dart' show EventsWidget;
+export '/pages/event_add_page/event_add_page_widget.dart' show EventAddPageWidget;
+export '/pages/event_edit_page/event_edit_page_widget.dart' show EventEditPageWidget;
+export '/pages/events_detail_page/events_detail_page_widget.dart' show EventsDetailPageWidget;
+export '/components/event_recommendation/event_recommendation_widget.dart' show EventRecommendationWidget;
+
+// Shop module
+export '/shop/pages/home/home_widget.dart' show HomeWidget;
+export '/shop/pages/product_detail/product_detail_widget.dart' show ProductDetailWidget;
+export '/shop/pages/cart/cart_widget.dart' show CartWidget;
+export '/shop/pages/favorite/favorite_widget.dart' show FavoriteWidget;
+export '/components/congratspayment/congratspayment_widget.dart' show CongratspaymentWidget;
+export '/components/empty_products/empty_products_widget.dart' show EmptyProductsWidget;

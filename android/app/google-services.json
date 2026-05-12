@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1003213291144",
+    "project_id": "pawtech-5w1tfs",
+    "storage_bucket": "pawtech-5w1tfs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003213291144:android:844d5b143b31712731e93d",
+        "android_client_info": {
+          "package_name": "com.mycompany.pawtech1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlcckpmpoaX2luYHfZbpUmeTKHmrbZ1dw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
